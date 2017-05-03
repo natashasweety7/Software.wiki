@@ -26,9 +26,7 @@ since all the machines will need a ConnectID – essentially a database user id 
 
 3-Tier
 
-https://peoplesoftfscmtraining.files.wordpress.com/2017/04/0dde3-ps-arch-3tier.jpg
-
-To address the drawbacks of the 2-Tier model, PeopleSoft offers the 3-tier mode.
+![3 tire](https://peoplesoftfscmtraining.files.wordpress.com/2017/04/0dde3-ps-arch-3tier.jpg)
 In this method, the client application connects to the App Server that is already connected to the DB server. Thus, this method does not require the ConnectID and associated password.
 Here, the three tiers are the local machine where the PSIDE.exe is installed, the App Server and the DB server.
 
@@ -37,8 +35,7 @@ Other advantages of this model are :
 database client need not be installed on each of the client machines
 reduced network traffic between the client and the App server
 4-Tier
-https://peoplesoftfscmtraining.files.wordpress.com/2017/04/c22f7-ps-arch-4tier.jpg
-PeopleSoft’s 4-Tier mode is its Pure Internet Architecture that is popularly called the PIA. This is entirely a web-based solution. It was introduced with PeopleTools 8. There are no PeopleSoft executables on the client.
+![4 tire](https://peoplesoftfscmtraining.files.wordpress.com/2017/04/c22f7-ps-arch-4tier.jpg)ed the PIA. This is entirely a web-based solution. It was introduced with PeopleTools 8. There are no PeopleSoft executables on the client.
 The four tiers here are the web browser, Web Server, App Server and the DB server.
 
 Under this model, the client – web browser – connects to the Web server that is connected to the App server that ultimately is connected to the DB server.
