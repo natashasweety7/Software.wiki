@@ -1,6 +1,6 @@
 # [java](https://mindmajix.com/java-spring-training)
 
-![java spring](https://juliatrainings.files.wordpress.com/2017/05/picture2.png)ring Framework is an application framework and inversion of control container for the Java platform. The framework’s core features can be used by any Java application, but there are extensions for building web applications on top of the Java EE platform. Although the framework does not impose any specific programming model, it has become popular in the Java community as an alternative to, replacement for, or even addition to the Enterprise JavaBeans (EJB) model. The Spring Framework is open source.
+![java spring](https://juliatrainings.files.wordpress.com/2017/05/picture2.png)sring Framework is an application framework and inversion of control container for the Java platform. The framework’s core features can be used by any Java application, but there are extensions for building web applications on top of the Java EE platform. Although the framework does not impose any specific programming model, it has become popular in the Java community as an alternative to, replacement for, or even addition to the Enterprise JavaBeans (EJB) model. The Spring Framework is open source.
 
 VERSION HISTORY
 
@@ -12,8 +12,7 @@ Spring Framework 4.3 has been released on 10 June 2016. The 4.3.0.RC1 version is
 
 MODULES
 
-![](https://juliatrainings.files.wordpress.com/2017/05/picture12.jpg?w=225&h=190)
-sring Framework includes several modules that provide a range of services:
+![](https://juliatrainings.files.wordpress.com/2017/05/picture12.jpg?w=225&h=190)sring Framework includes several modules that provide a range of services:
 
 Spring Core Container: this is the base module of Spring and provides spring containers (BeanFactory and ApplicationContext).
 Aspect-oriented programming: enables implementing cross-cutting concerns.
