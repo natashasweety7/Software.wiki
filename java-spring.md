@@ -40,9 +40,7 @@ The container can be turned into a partially compliant EJB 3.0 container by mean
 
 ### Aspect-oriented programming framework
 
-https://juliatrainings.files.wordpress.com/2017/05/picture42.jpg?w=440&h=212
-
-The Spring Framework has its own Aspect-oriented programming (AOP) framework that modularizes cross-cutting concerns in aspects. The motivation for creating a separate AOP framework comes from the belief that it would be possible to provide basic AOP features without too much complexity in either design, implementation, or configuration. The Spring AOP framework also takes full advantage of the Spring container.
+![java spring](https://juliatrainings.files.wordpress.com/2017/05/picture42.jpg?w=440&h=212)rk that modularizes cross-cutting concerns in aspects. The motivation for creating a separate AOP framework comes from the belief that it would be possible to provide basic AOP features without too much complexity in either design, implementation, or configuration. The Spring AOP framework also takes full advantage of the Spring container.
 
 The Spring AOP framework is proxy pattern-based, and is configured at run time. This removes the need for a compilation step or load-time weaving. On the other hand, interception only allows for public method-execution on existing objects at a join point.
 
@@ -74,9 +72,7 @@ The Spring team decided not to introduce new AOP-related terminology; therefore,
 
 ### DATA ACCESS FRAMEWORK
 
-https://juliatrainings.files.wordpress.com/2017/05/picture52.jpg
-
-Spring’s data access framework addresses common difficulties developers face when working with databases in applications. Support is provided for all popular data access frameworks in Java: JDBC, iBatis/MyBatis, Hibernate, JDO, JPA, Oracle TopLink, Apache OJB, and Apache Cayenne, among others.
+![java spring](https://juliatrainings.files.wordpress.com/2017/05/picture52.jpg)elopers face when working with databases in applications. Support is provided for all popular data access frameworks in Java: JDBC, iBatis/MyBatis, Hibernate, JDO, JPA, Oracle TopLink, Apache OJB, and Apache Cayenne, among others.
 
 For all of these supported frameworks, Spring provides these features
 
