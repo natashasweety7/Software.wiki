@@ -12,7 +12,7 @@ Spring Framework 4.3 has been released on 10 June 2016. The 4.3.0.RC1 version is
 
 MODULES
 
-![](https://juliatrainings.files.wordpress.com/2017/05/picture12.jpg?w=225&h=190)sring Framework includes several modules that provide a range of services:
+![](https://juliatrainings.files.wordpress.com/2017/05/picture12.jpg?w=225&h=190) sring Framework includes several modules that provide a range of services:
 
 Spring Core Container: this is the base module of Spring and provides spring containers (BeanFactory and ApplicationContext).
 Aspect-oriented programming: enables implementing cross-cutting concerns.
@@ -28,9 +28,7 @@ Remote management: configurative exposure and management of Java objects for loc
 Testing: support classes for writing unit tests and integration tests
 
 ### INVERSION OF CONTROL CONTAINER (DEPENDENCY INJECTION)
-https://juliatrainings.files.wordpress.com/2017/05/picture33.jpg
-
-Central to the Spring Framework is its inversion of control (IoC) container, which provides a consistent means of configuring and managing Java objects using reflection. The container is responsible for managing object lifecycles of specific objects: creating these objects, calling their initialization methods, and configuring these objects by wiring them together
+https://juliatrainings.files.wordpress.com/2017/05/picture33.jpg Central to the Spring Framework is its inversion of control (IoC) container, which provides a consistent means of configuring and managing Java objects using reflection. The container is responsible for managing object lifecycles of specific objects: creating these objects, calling their initialization methods, and configuring these objects by wiring them together
 
 Objects created by the container are also called managed objects or beans. The container can be configured by loading XML files or detecting specific Java annotations on configuration classes. These data sources contain the bean definitions that provide the information required to create the beans.
 
