@@ -28,7 +28,7 @@ Remote management: configurative exposure and management of Java objects for loc
 Testing: support classes for writing unit tests and integration tests
 
 ### INVERSION OF CONTROL CONTAINER (DEPENDENCY INJECTION)
-https://juliatrainings.files.wordpress.com/2017/05/picture33.jpg Central to the Spring Framework is its inversion of control (IoC) container, which provides a consistent means of configuring and managing Java objects using reflection. The container is responsible for managing object lifecycles of specific objects: creating these objects, calling their initialization methods, and configuring these objects by wiring them together
+![java spring](https://juliatrainings.files.wordpress.com/2017/05/picture33.jpg) container, which provides a consistent means of configuring and managing Java objects using reflection. The container is responsible for managing object lifecycles of specific objects: creating these objects, calling their initialization methods, and configuring these objects by wiring them together
 
 Objects created by the container are also called managed objects or beans. The container can be configured by loading XML files or detecting specific Java annotations on configuration classes. These data sources contain the bean definitions that provide the information required to create the beans.
 
